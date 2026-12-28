@@ -16,7 +16,7 @@
 		"composer-plugin-api": "^2.2"
 	},
 	"require-dev": {
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"composer/composer": "^2.2",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
