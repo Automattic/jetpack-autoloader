@@ -21,7 +21,7 @@ use Composer\Util\PackageSorter;
  */
 class AutoloadGenerator {
 
-	const VERSION = '6.0.5-alpha';
+	const VERSION = '6.0.5';
 
 	/**
 	 * IO object.
